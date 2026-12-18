@@ -73,3 +73,10 @@ The `acoustic_toolbox.standards` module consists of modules where all code and v
 ### [Sound Quality](sound_quality.md)
 
 The `acoustic_toolbox.sound_quality` module gather functions to compute sound quality indices.
+
+<div class="grid cards" markdown>
+
+- [roughness_daniel_weber](sound_quality/roughness_daniel_weber.md)
+- [utilities](sound_quality/utilities.md)
+
+</div>
