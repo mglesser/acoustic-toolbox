@@ -69,3 +69,7 @@ The `acoustic_toolbox.standards` module consists of modules where all code and v
 - [ISO/TR 25417:2007](standards/iso_tr_25417_2007.md)
 
 </div>
+
+### [Sound Quality](sound_quality.md)
+
+The `acoustic_toolbox.sound_quality` module gather functions to compute sound quality indices.
